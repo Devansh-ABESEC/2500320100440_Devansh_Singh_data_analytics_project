@@ -1,1 +1,85 @@
-# 2500320100440_Devansh_Singh_data_analytics_project
+# Student Performance and Attendance Dashboard
+
+An end-to-end data analytics and engineering project that merges, cleans, models, queries, tests, and visualizes B.Tech student attendance and examination marks using **Python**, **SQLite / Oracle SQL & PL/SQL**, **Jupyter Notebook**, and an interactive **Streamlit** dashboard.
+
+## Problem Statement
+Departmental attendance logs and exam marks are often stored in separate spreadsheets containing duplicates, missing scores, inconsistent absent codes (`"AB"`, `-1`), and mixed date formats—making it difficult to monitor the 75% attendance requirement, verify CBCS letter grades, and rank toppers accurately. This pipeline automates data integration into a validated star schema, reconciles Python KPIs with SQL queries, and provides live interactive filtering via Streamlit.
+
+## Key Verified Results
+- **Dataset Scale**: `1,800` student-course-term enrollments (`150` unique students across `5` departments, `10` courses, `2` terms: `2025-ODD` & `2026-EVEN`).
+- **Overall Outcomes**: **90.33%** Pass Rate (`1,626` Pass, `99` Fail, `75` Absent), **61.57 / 100** Average Total Marks (`110,817.8` total sum), and **81.25%** Average Attendance.
+- **Attendance Risk (<75%)**: **389** enrollments (**21.61%**, affecting `87` unique students) fall below 75% attendance. Critical-attendance students (`<60%`) pass at **80.61%** (`53.97` avg marks) vs **92.38%** (`62.71` avg marks) for `75–89.9%` attendance.
+- **Department Highlights**: **ECE** leads in pass rate (**95.00%**) and **ME** leads in average marks (**65.74**), while **CE** has the lowest pass rate (**83.61%**) and highest low-attendance count (**122**).
+- **Automated Tests**: **8 / 8 PASS** in `tests/test_pipeline.py` (including 20-student grade hand-check, `<75%` roster check, rank-tie verification, and Python-vs-SQL reconciliation).
+
+## Folder Structure
+```text
+student-performance-dashboard/
+├── app/
+│   └── streamlit_app.py              # Interactive Streamlit + Plotly dashboard
+├── data/
+│   ├── raw/                          # Raw synthetic CSVs with injected anomalies
+│   ├── clean/                        # Cleaned star-schema CSVs (4 dims + 1 fact)
+│   └── student_warehouse.db          # Built SQLite 3 star-schema database
+├── docs/
+│   ├── data_dictionary.md            # Star-schema ER diagram & column rules
+│   ├── final_report.md               # Complete academic project report
+│   ├── powerbi_and_excel_guide.md    # Power BI DAX + 3-page layout & Excel guide
+│   └── srs_and_problem.md            # Problem statement, objectives, FR/NFR SRS
+├── notebooks/
+│   └── student_analysis.ipynb        # Executed end-to-end Jupyter analysis notebook
+├── reports/
+│   ├── figures/                      # 4 PNG analytical charts
+│   ├── sql_results/                  # CSV outputs from all 7 SQL queries
+│   ├── data_quality_log.csv          # Row counts & rules for every cleaning fix
+│   ├── hand_check_20_students.csv    # 20-student manual grade verification table
+│   ├── kpis.json                     # Reconciled KPI metrics JSON
+│   ├── low_attendance_students.csv   # Students below 75% attendance threshold
+│   └── test_results.csv              # Automated PASS/FAIL test log
+├── sql/
+│   ├── oracle_schema_and_plsql.sql   # Oracle DDL, analytical views, PL/SQL grader
+│   ├── queries.sql                   # 7 analytical SQL queries (JOIN, CASE, LAG, DENSE_RANK)
+│   └── schema.sql                    # SQLite star-schema DDL with PK/FK/CHECK
+├── src/
+│   ├── analyze_and_plot.py           # Computes KPIs & exports 4 PNG charts
+│   ├── clean_data.py                 # Cleans, merges, grades & logs data quality
+│   ├── generate_data.py              # Reproducible raw dataset generator (seed=42)
+│   └── load_and_query.py             # Loads SQLite DB & exports 7 query CSVs
+├── tests/
+│   └── test_pipeline.py              # 8 automated data & grade verification tests
+├── requirements.txt                  # Python dependencies
+├── run_all.py                        # One-command full pipeline runner
+└── README.md
+```
+
+## How to Run (5 Steps)
+1. **Install dependencies**:
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. **Generate raw datasets** (into `data/raw/`):
+   ```bash
+   python src/generate_data.py
+   ```
+3. **Clean, merge, and grade data** (into `data/clean/` & `reports/`):
+   ```bash
+   python src/clean_data.py
+   ```
+4. **Build SQLite warehouse, run SQL queries & generate KPIs/charts**:
+   ```bash
+   python src/load_and_query.py
+   python src/analyze_and_plot.py
+   ```
+   *(Or run steps 2–4 plus tests in one command via `python run_all.py`.)*
+5. **Run verification tests and launch the interactive dashboard**:
+   ```bash
+   python tests/test_pipeline.py
+   streamlit run app/streamlit_app.py
+   ```
+
+## Data Source & Assumptions
+- **Data Source**: Reproducible synthetic university dataset generated by `src/generate_data.py` with fixed seed `42` modeling `150` B.Tech students across `5` departments (`CSE`, `ECE`, `IT`, `ME`, `CE`) and `10` courses over `2` terms (`2025-ODD`, `2026-EVEN`).
+- **Assumptions**:
+  - Passing requires `total_marks >= 40` (out of `30` internal + `70` external) AND `exam_status = 'Present'`.
+  - Minimum attendance eligibility threshold is `75.0%`.
+  - CBCS grading scale: `O` (90–100), `A+` (80–89), `A` (70–79), `B+` (60–69), `B` (50–59), `C` (45–49), `P` (40–44), `F` (<40), `AB` (Absent).

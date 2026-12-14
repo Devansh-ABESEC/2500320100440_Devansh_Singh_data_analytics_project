@@ -1,0 +1,21 @@
+record_id,student_id,student_name,department,course_id,term_id,attendance_pct,internal_marks,external_marks,total_marks,exam_status,grade,grade_points,result_status,course_dense_rank
+152,STU0114,Devansh Saxena,ME,CS301,2025-ODD,78.72,26.3,70.0,96.3,Present,O,10,Pass,1
+177,STU0146,Vihaan Chauhan,CSE,CS301,2025-ODD,88.37,30.0,64.8,94.8,Present,O,10,Pass,2
+61,STU0001,Aditya Pandey,CSE,CS301,2025-ODD,62.79,28.0,66.0,94.0,Present,O,10,Pass,3
+62,STU0002,Aadhya Agarwal,ECE,CS301,2025-ODD,93.18,28.0,66.0,94.0,Present,O,10,Pass,3
+142,STU0102,Harsh Yadav,ECE,CS301,2025-ODD,78.26,24.2,69.5,93.7,Present,O,10,Pass,4
+150,STU0112,Sneha Jain,ECE,CS301,2025-ODD,53.33,23.7,70.0,93.7,Present,O,10,Pass,4
+79,STU0023,Kunal Patel,IT,CS301,2025-ODD,92.11,27.9,64.0,91.9,Present,O,10,Pass,5
+64,STU0004,Aditya Yadav,ME,CS301,2025-ODD,88.64,25.9,63.1,89.0,Present,A+,9,Pass,6
+89,STU0036,Priya Pandey,CSE,CS301,2025-ODD,80.0,30.0,58.1,88.1,Present,A+,9,Pass,7
+84,STU0029,Navya Dubey,ME,CS301,2025-ODD,100.0,27.6,59.6,87.2,Present,A+,9,Pass,8
+172,STU0139,Aarav Rastogi,ME,CS301,2025-ODD,90.24,23.0,63.8,86.8,Present,A+,9,Pass,9
+70,STU0012,Pari Mehta,ECE,CS301,2025-ODD,95.12,23.4,62.2,85.6,Present,A+,9,Pass,10
+86,STU0032,Diya Mehta,ECE,CS301,2025-ODD,95.35,29.7,54.8,84.5,Present,A+,9,Pass,11
+91,STU0038,Priya Chauhan,IT,CS301,2025-ODD,78.72,23.3,59.4,82.7,Present,A+,9,Pass,12
+75,STU0018,Sai Patel,IT,CS301,2025-ODD,100.0,26.5,55.2,81.7,Present,A+,9,Pass,13
+126,STU0082,Riya Saxena,ECE,CS301,2025-ODD,79.17,27.0,54.4,81.4,Present,A+,9,Pass,14
+65,STU0006,Priya Yadav,CSE,CS301,2025-ODD,84.78,22.0,58.8,80.8,Present,A+,9,Pass,15
+105,STU0056,Sneha Tiwari,CSE,CS301,2025-ODD,80.85,24.3,56.5,80.8,Present,A+,9,Pass,15
+144,STU0104,Vihaan Rastogi,ME,CS301,2025-ODD,100.0,25.6,54.6,80.2,Present,A+,9,Pass,16
+92,STU0039,Myra Chauhan,ME,CS301,2025-ODD,85.0,26.9,53.0,79.9,Present,A,8,Pass,17

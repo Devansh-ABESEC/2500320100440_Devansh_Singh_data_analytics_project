@@ -1,0 +1,6 @@
+department,student_count,enrollments,avg_attendance_pct,avg_internal_marks,avg_external_marks,avg_total_marks,pass_rate_pct,low_attendance_cases
+ME,30,360,81.51,20.97,44.76,65.74,94.17,74
+ECE,30,360,81.94,20.25,42.55,62.79,95.0,68
+CSE,30,360,82.61,19.96,41.2,61.15,88.06,58
+IT,30,360,82.42,19.77,41.32,61.09,90.83,67
+CE,30,360,77.76,19.12,37.94,57.05,83.61,122

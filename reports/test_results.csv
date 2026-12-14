@@ -1,0 +1,9 @@
+test_id,status,details
+TC01_no_duplicate_keys,PASS,"Duplicate counts={'dim_students.student_id': 0, 'dim_courses.course_id': 0, 'dim_terms.term_id': 0, 'dim_date.date_key': 0, 'fact.record_id': 0, 'fact.composite_key': 0}"
+TC02_no_missing_required_fields,PASS,"Null counts={'dim_students': 0, 'dim_courses': 0, 'dim_terms': 0, 'dim_date': 0, 'fact_student_performance': 0}"
+TC03_valid_value_ranges,PASS,"Checked 1800 rows across marks, attendance, and grades"
+TC04_referential_integrity,PASS,"Orphan FKs: students=0, courses=0, terms=0, dates=0"
+TC05_python_equals_sql_totals,PASS,"rows=1800/1800, sum_marks=110817.8/110817.8, pass=1626/1626"
+TC06_hand_check_20_students_grades,PASS,"Checked 20 students, mismatches=0"
+TC07_absent_and_low_attendance_rules,PASS,"absent_rows=75 (valid=True), low_attendance_rows=389 (matches=True)"
+TC08_tie_in_rank_dense_rank,PASS,Found 8 tied topper rows with consistent DENSE_RANK

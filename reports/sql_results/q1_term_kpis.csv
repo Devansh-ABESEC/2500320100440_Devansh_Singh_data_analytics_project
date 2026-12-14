@@ -1,0 +1,3 @@
+term_id,term_name,total_records,unique_students,avg_attendance_pct,avg_total_marks,pass_count,fail_count,absent_count,pass_rate_pct,low_attendance_count
+2025-ODD,Odd Semester 2025-26,900,150,81.09,61.34,811,48,41,90.11,190
+2026-EVEN,Even Semester 2025-26,900,150,81.4,61.79,815,51,34,90.56,199

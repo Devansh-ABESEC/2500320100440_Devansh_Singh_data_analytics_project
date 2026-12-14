@@ -1,0 +1,11 @@
+course_id,course_name,department,credits,max_internal,max_external,max_total,pass_marks
+CS301,Data Structures & Algorithms,CSE,4,30,70,100,40
+CS302,Database Management Systems,CSE,4,30,70,100,40
+CS303,Operating Systems,CSE,4,30,70,100,40
+IT301,Web Technologies,IT,3,30,70,100,40
+EC301,Digital Electronics,ECE,4,30,70,100,40
+EC302,Signals & Systems,ECE,3,30,70,100,40
+ME301,Engineering Thermodynamics,ME,4,30,70,100,40
+CE301,Structural Analysis,CE,4,30,70,100,40
+MA301,Discrete Mathematics,ALL,4,30,70,100,40
+HS301,Engineering Economics,ALL,2,30,70,100,40

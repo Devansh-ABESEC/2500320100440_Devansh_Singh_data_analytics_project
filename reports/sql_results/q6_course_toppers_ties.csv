@@ -1,0 +1,65 @@
+term_id,course_id,course_name,course_rank,student_id,student_name,department,total_marks,grade
+2025-ODD,CE301,Structural Analysis,1,STU0124,Priya Tiwari,ME,98.5,O
+2025-ODD,CE301,Structural Analysis,2,STU0039,Myra Chauhan,ME,95.1,O
+2025-ODD,CE301,Structural Analysis,3,STU0114,Devansh Saxena,ME,94.6,O
+2025-ODD,CS301,Data Structures & Algorithms,1,STU0114,Devansh Saxena,ME,96.3,O
+2025-ODD,CS301,Data Structures & Algorithms,2,STU0146,Vihaan Chauhan,CSE,94.8,O
+2025-ODD,CS301,Data Structures & Algorithms,3,STU0001,Aditya Pandey,CSE,94.0,O
+2025-ODD,CS301,Data Structures & Algorithms,3,STU0002,Aadhya Agarwal,ECE,94.0,O
+2025-ODD,CS302,Database Management Systems,1,STU0123,Kiara Tiwari,IT,97.7,O
+2025-ODD,CS302,Database Management Systems,2,STU0065,Navya Patel,CE,93.6,O
+2025-ODD,CS302,Database Management Systems,3,STU0022,Shruti Agarwal,ECE,92.5,O
+2025-ODD,CS303,Operating Systems,1,STU0016,Shruti Agarwal,CSE,93.3,O
+2025-ODD,CS303,Operating Systems,2,STU0126,Aditya Dubey,CSE,89.3,A+
+2025-ODD,CS303,Operating Systems,3,STU0036,Priya Pandey,CSE,83.9,A+
+2025-ODD,EC301,Digital Electronics,1,STU0029,Navya Dubey,ME,100.0,O
+2025-ODD,EC301,Digital Electronics,1,STU0114,Devansh Saxena,ME,100.0,O
+2025-ODD,EC301,Digital Electronics,2,STU0123,Kiara Tiwari,IT,92.9,O
+2025-ODD,EC301,Digital Electronics,3,STU0124,Priya Tiwari,ME,91.1,O
+2025-ODD,EC302,Signals & Systems,1,STU0082,Riya Saxena,ECE,90.5,O
+2025-ODD,EC302,Signals & Systems,2,STU0022,Shruti Agarwal,ECE,79.4,A
+2025-ODD,EC302,Signals & Systems,3,STU0092,Devansh Agarwal,ECE,77.7,A
+2025-ODD,HS301,Engineering Economics,1,STU0114,Devansh Saxena,ME,100.0,O
+2025-ODD,HS301,Engineering Economics,2,STU0095,Kabir Jain,CE,94.9,O
+2025-ODD,HS301,Engineering Economics,3,STU0129,Aarav Gupta,ME,92.3,O
+2025-ODD,IT301,Web Technologies,1,STU0121,Tanvi Mehta,CSE,90.1,O
+2025-ODD,IT301,Web Technologies,2,STU0128,Devansh Nair,IT,87.9,A+
+2025-ODD,IT301,Web Technologies,3,STU0146,Vihaan Chauhan,CSE,87.3,A+
+2025-ODD,MA301,Discrete Mathematics,1,STU0114,Devansh Saxena,ME,95.5,O
+2025-ODD,MA301,Discrete Mathematics,2,STU0023,Kunal Patel,IT,94.3,O
+2025-ODD,MA301,Discrete Mathematics,3,STU0036,Priya Pandey,CSE,91.7,O
+2025-ODD,ME301,Engineering Thermodynamics,1,STU0124,Priya Tiwari,ME,97.2,O
+2025-ODD,ME301,Engineering Thermodynamics,2,STU0149,Myra Rastogi,ME,90.7,O
+2025-ODD,ME301,Engineering Thermodynamics,3,STU0015,Rohan Patel,CE,87.1,A+
+2026-EVEN,CE301,Structural Analysis,1,STU0065,Navya Patel,CE,97.6,O
+2026-EVEN,CE301,Structural Analysis,2,STU0139,Aarav Rastogi,ME,97.4,O
+2026-EVEN,CE301,Structural Analysis,3,STU0020,Arjun Dubey,CE,93.0,O
+2026-EVEN,CE301,Structural Analysis,3,STU0029,Navya Dubey,ME,93.0,O
+2026-EVEN,CS301,Data Structures & Algorithms,1,STU0114,Devansh Saxena,ME,100.0,O
+2026-EVEN,CS301,Data Structures & Algorithms,2,STU0023,Kunal Patel,IT,95.1,O
+2026-EVEN,CS301,Data Structures & Algorithms,3,STU0004,Aditya Yadav,ME,92.7,O
+2026-EVEN,CS302,Database Management Systems,1,STU0123,Kiara Tiwari,IT,99.9,O
+2026-EVEN,CS302,Database Management Systems,2,STU0036,Priya Pandey,CSE,95.7,O
+2026-EVEN,CS302,Database Management Systems,3,STU0146,Vihaan Chauhan,CSE,93.6,O
+2026-EVEN,CS303,Operating Systems,1,STU0121,Tanvi Mehta,CSE,92.4,O
+2026-EVEN,CS303,Operating Systems,2,STU0016,Shruti Agarwal,CSE,84.6,A+
+2026-EVEN,CS303,Operating Systems,3,STU0011,Aadhya Kumar,CSE,81.4,A+
+2026-EVEN,EC301,Digital Electronics,1,STU0018,Sai Patel,IT,97.0,O
+2026-EVEN,EC301,Digital Electronics,2,STU0128,Devansh Nair,IT,94.9,O
+2026-EVEN,EC301,Digital Electronics,3,STU0092,Devansh Agarwal,ECE,94.8,O
+2026-EVEN,EC302,Signals & Systems,1,STU0095,Kabir Jain,CE,97.1,O
+2026-EVEN,EC302,Signals & Systems,2,STU0082,Riya Saxena,ECE,88.7,A+
+2026-EVEN,EC302,Signals & Systems,3,STU0065,Navya Patel,CE,86.6,A+
+2026-EVEN,HS301,Engineering Economics,1,STU0139,Aarav Rastogi,ME,99.7,O
+2026-EVEN,HS301,Engineering Economics,2,STU0029,Navya Dubey,ME,98.0,O
+2026-EVEN,HS301,Engineering Economics,2,STU0121,Tanvi Mehta,CSE,98.0,O
+2026-EVEN,HS301,Engineering Economics,3,STU0124,Priya Tiwari,ME,94.3,O
+2026-EVEN,IT301,Web Technologies,1,STU0123,Kiara Tiwari,IT,91.6,O
+2026-EVEN,IT301,Web Technologies,2,STU0018,Sai Patel,IT,91.3,O
+2026-EVEN,IT301,Web Technologies,3,STU0056,Sneha Tiwari,CSE,88.6,A+
+2026-EVEN,MA301,Discrete Mathematics,1,STU0114,Devansh Saxena,ME,98.4,O
+2026-EVEN,MA301,Discrete Mathematics,2,STU0024,Kiara Pandey,ME,86.9,A+
+2026-EVEN,MA301,Discrete Mathematics,3,STU0022,Shruti Agarwal,ECE,86.5,A+
+2026-EVEN,ME301,Engineering Thermodynamics,1,STU0139,Aarav Rastogi,ME,93.7,O
+2026-EVEN,ME301,Engineering Thermodynamics,2,STU0065,Navya Patel,CE,93.4,O
+2026-EVEN,ME301,Engineering Thermodynamics,3,STU0024,Kiara Pandey,ME,90.1,O

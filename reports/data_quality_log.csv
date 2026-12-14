@@ -1,0 +1,16 @@
+issue,rule_applied,rows_affected
+Duplicate student_id rows in students_raw,Keep first occurrence per student_id,3
+Inconsistent whitespace/casing in student_name & department,Trim whitespace; Title-case names; Uppercase department codes,12
+Missing gender in students_raw,Impute missing gender with 'Unknown' instead of dropping rows,5
+Missing section in students_raw,Impute missing section with default section 'A',4
+Inconsistent whitespace/casing in courses_raw department,Trim and uppercase course department codes,1
+"Duplicate (student_id, course_id, term_id) rows in attendance_raw",Deduplicate on composite key keeping first record,12
+Mixed DD/MM/YYYY and YYYY-MM-DD dates in attendance_raw,Normalize all assessment_date values to ISO YYYY-MM-DD,25
+Missing classes_attended values in attendance_raw,Impute using median attendance ratio (0.84) * classes_held,12
+Invalid classes_attended (< 0 or > classes_held) in attendance_raw,"Clamp classes_attended to valid [0, classes_held] range",10
+"Duplicate (student_id, course_id, term_id) rows in marks_raw",Deduplicate on composite key keeping first record,18
+Mixed DD/MM/YYYY and YYYY-MM-DD dates in marks_raw,Normalize all assessment_date values to ISO YYYY-MM-DD,25
+"Inconsistent exam_status strings ('AB', 'absent', 'present', ' PRESENT ')",Map to canonical 'Present' or 'Absent',70
+"Absent exam marks encoded as 'AB', -1, or NaN",Standardize external_marks to 0.0 for Absent records,75
+Missing internal_marks values in marks_raw,Impute with per-course median internal_marks,15
+Out-of-range internal (>30 or <0) or external (>70 or <0) marks,"Clamp internal_marks to [0, 30] and external_marks to [0, 70]",10

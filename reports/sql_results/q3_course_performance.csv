@@ -1,0 +1,11 @@
+course_id,course_name,offering_dept,total_students,avg_attendance_pct,avg_total_marks,pass_rate_pct,absent_count,course_score_rank
+CE301,Structural Analysis,CE,120,79.3,65.04,91.67,5,1
+CS301,Data Structures & Algorithms,CSE,240,83.11,64.68,92.5,8,2
+EC301,Digital Electronics,ECE,180,80.87,63.95,92.22,10,3
+HS301,Engineering Economics,ALL,300,81.3,63.91,92.67,13,4
+CS303,Operating Systems,CSE,60,83.35,61.97,90.0,1,5
+CS302,Database Management Systems,CSE,240,81.17,61.36,91.25,10,6
+ME301,Engineering Thermodynamics,ME,120,79.76,59.97,90.0,3,7
+IT301,Web Technologies,IT,120,82.42,59.38,84.17,8,8
+EC302,Signals & Systems,ECE,120,78.98,57.8,89.17,5,9
+MA301,Discrete Mathematics,ALL,300,81.37,57.01,87.0,12,10

@@ -1,0 +1,59 @@
+{
+  "total_enrollments": 1800,
+  "unique_students": 150,
+  "total_courses": 10,
+  "avg_attendance_pct": 81.25,
+  "avg_total_marks": 61.57,
+  "sum_total_marks": 110817.8,
+  "pass_count": 1626,
+  "fail_count": 99,
+  "absent_count": 75,
+  "pass_rate_pct": 90.33,
+  "absent_rate_pct": 4.17,
+  "low_attendance_records": 389,
+  "low_attendance_unique_students": 87,
+  "low_attendance_pct_of_records": 21.61,
+  "attendance_marks_pearson_r_present": 0.1232,
+  "department_summary": [
+    {
+      "department": "CE",
+      "enrollments": 360,
+      "avg_attendance_pct": 77.76,
+      "avg_total_marks": 57.05,
+      "pass_rate_pct": 83.61,
+      "low_attendance_cases": 122
+    },
+    {
+      "department": "CSE",
+      "enrollments": 360,
+      "avg_attendance_pct": 82.61,
+      "avg_total_marks": 61.15,
+      "pass_rate_pct": 88.06,
+      "low_attendance_cases": 58
+    },
+    {
+      "department": "ECE",
+      "enrollments": 360,
+      "avg_attendance_pct": 81.94,
+      "avg_total_marks": 62.79,
+      "pass_rate_pct": 95.0,
+      "low_attendance_cases": 68
+    },
+    {
+      "department": "IT",
+      "enrollments": 360,
+      "avg_attendance_pct": 82.42,
+      "avg_total_marks": 61.09,
+      "pass_rate_pct": 90.83,
+      "low_attendance_cases": 67
+    },
+    {
+      "department": "ME",
+      "enrollments": 360,
+      "avg_attendance_pct": 81.51,
+      "avg_total_marks": 65.74,
+      "pass_rate_pct": 94.17,
+      "low_attendance_cases": 74
+    }
+  ]
+}
