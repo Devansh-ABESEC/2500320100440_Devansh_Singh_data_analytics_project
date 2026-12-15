@@ -1,5 +1,6 @@
 # Analytical Final Report: Student Performance and Attendance Dashboard
 
+**Live Deployed Dashboard:** https://devansh-abesec.github.io/2500320100440_Devansh_Singh_data_analytics_project/  
 **GitHub Repository:** https://github.com/Devansh-ABESEC/2500320100440_Devansh_Singh_data_analytics_project.git
 
 ## 1. Executive Abstract
@@ -164,6 +165,7 @@ Both `notebooks/student_analysis.ipynb` (executed via `nbconvert`) and `app/stre
 ---
 
 ## 9. Repository & References
+- **Live Deployed Dashboard**: https://devansh-abesec.github.io/2500320100440_Devansh_Singh_data_analytics_project/
 - **GitHub Repository**: https://github.com/Devansh-ABESEC/2500320100440_Devansh_Singh_data_analytics_project.git
 - **Executable Pipeline**: `run_all.py`, `src/generate_data.py`, `src/clean_data.py`, `src/load_and_query.py`, `src/analyze_and_plot.py`, `tests/test_pipeline.py`
 - **SQL & Oracle Artifacts**: `sql/schema.sql`, `sql/queries.sql`, `sql/oracle_schema_and_plsql.sql`
