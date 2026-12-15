@@ -1,5 +1,7 @@
 # Analytical Final Report: Student Performance and Attendance Dashboard
 
+**GitHub Repository:** https://github.com/Devansh-ABESEC/2500320100440_Devansh_Singh_data_analytics_project.git
+
 ## 1. Executive Abstract
 The **Student Performance and Attendance Dashboard** project delivers a reproducible, end-to-end academic analytics pipeline and decision-support dashboard integrating student enrollment metadata, attendance records, and examination marks. Starting from raw, anomaly-injected CSV sources (`153` student rows, `1,812` attendance rows, and `1,818` marks rows), the Python ETL pipeline resolves **15 distinct categories of data-quality anomalies** without silently dropping valid enrollments and builds a conformed **5-table star schema** (`1,800` enrollments across `150` unique students, `10` courses, and `2` academic terms: `2025-ODD` and `2026-EVEN`).
 
@@ -158,3 +160,11 @@ Both `notebooks/student_analysis.ipynb` (executed via `nbconvert`) and `app/stre
 ## 8. Limitations & Conclusion
 - **Limitations**: The dataset is synthetically generated (`seed=42`) to model B.Tech academic records cleanly without exposing real student PII; Power BI (`.pbix`) and Excel pivot workflows are documented in `docs/powerbi_and_excel_guide.md` rather than committed as proprietary binary workbooks.
 - **Conclusion**: This project demonstrates a production-grade analytics workflow uniting Python data engineering, relational star-schema modeling, Oracle PL/SQL compatibility, automated quality testing, and interactive visual analytics—turning raw departmental spreadsheets into verifiable, actionable academic intelligence.
+
+---
+
+## 9. Repository & References
+- **GitHub Repository**: https://github.com/Devansh-ABESEC/2500320100440_Devansh_Singh_data_analytics_project.git
+- **Executable Pipeline**: `run_all.py`, `src/generate_data.py`, `src/clean_data.py`, `src/load_and_query.py`, `src/analyze_and_plot.py`, `tests/test_pipeline.py`
+- **SQL & Oracle Artifacts**: `sql/schema.sql`, `sql/queries.sql`, `sql/oracle_schema_and_plsql.sql`
+- **Dashboard & Notebook**: `app/streamlit_app.py`, `notebooks/student_analysis.ipynb`
